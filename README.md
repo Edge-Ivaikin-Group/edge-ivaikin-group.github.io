@@ -139,3 +139,9 @@ The case pages replace the three short cards on the homepages. They reuse the pu
 The Russian `/ru/anticrisis/` service page adapts the existing automation page's design, public founder identity, contact routes and paid diagnostic model. New editorial material describes stalled delivery, owner-dependent operations, the handoff from sale to acceptance, diagnostic outputs and separately agreed implementation. The portfolio and team-rhythm article remain the evidence and practice references. The page adds no turnaround-performance, corporate-history or client claim and does not replace existing services or agreements. Price and duration are scoped individually; the initial conversation is limited to 20 minutes. Email opens a draft and Telegram opens the existing contact, so neither click is represented as a submitted request. No new tracking or client-side data collection is added. This service is Russian-only, with Russian and x-default metadata; existing localized homepages retain their language links.
 
 The 15 November editorial article `/ru/insights/stalled-project/` provides five checkable questions and a clearly fictional handoff example. It adds no client identity, performance or financial claims. Its CTA routes to the existing paid diagnostic; reciprocal links appear on the diagnostic and team-rhythm pages. Publication is not evidence of traffic, lead, or payment.
+
+## Commercial clarity — 14 November 2026
+
+The four homepages clarify the paid first stage, acceptance, ongoing operation and separately scoped development. Existing price references are preserved. New wording explains service boundaries and rights-aware reuse; it introduces no client result, historical entity claim, new contract term or guarantee. Existing cases, contracts and other service pages remain in force.
+
+The proposal-review booking block keeps its complementary landmark and accessible label; the existing layout and price anchors are unchanged.
