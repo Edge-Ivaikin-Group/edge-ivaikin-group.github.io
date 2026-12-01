@@ -7,6 +7,8 @@
 .situations article { border-top: 2px solid var(--gold); padding-top: 20px; }
 .situations h3, .deliverables h3 { font-size: 22px; line-height: 1.25; margin: 0 0 12px; }
 .situations p, .deliverables p { color: var(--muted); margin: 0; }
+.launch-case { margin-top: 20px; padding-inline-start: 16px; border-inline-start: 2px solid var(--gold); }
+.launch-case h4 { margin: 0 0 6px; font-size: 1rem; line-height: 1.4; }
 .diagnostic { border-top: 1px solid var(--line); padding-top: 44px; }
 .deliverables { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 60px; padding-left: 28px; }
 .deliverables li { padding-left: 8px; }
