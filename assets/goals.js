@@ -56,6 +56,7 @@
       if (/bot$/.test(first)) return "cta_bot";
       return "cta_telegram";
     }
+    if (/^(?:[a-z0-9-]+\.)*edgefocus\.(?:io|ru)$/.test(host)) return "cta_product";
     if (/\.pdf$/.test(path)) return "pdf_download";
     return "";
   }

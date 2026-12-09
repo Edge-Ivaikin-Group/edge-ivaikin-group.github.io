@@ -14,6 +14,7 @@ No markup, text or design is changed. The older `data-goal` goals from `assets/a
 | `cta_email` | click on a `mailto:` link |
 | `cta_whatsapp` | click on `wa.me` or `api.whatsapp.com` |
 | `cta_linkedin` | click on a `linkedin.com` link |
+| `cta_product` | click on an `edgefocus.io` / `edgefocus.ru` link (the own-product block and product links) |
 | `pdf_download` | click on a link to a `.pdf` file |
 | `form_submit` | submit of a form after browser validation passes (e.g. the lead form on `/ru/automation-ai/`) |
 

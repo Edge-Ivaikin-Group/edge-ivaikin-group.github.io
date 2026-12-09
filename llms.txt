@@ -7,6 +7,7 @@ Partnership terms are agreed individually. The partner pages state that no stand
 ## Pages
 
 - [Home (EN)](https://edgeivaikin.com/): services, engagement, published price anchors and contact
+- [EdgeFocus, the company product](https://landing.edgefocus.ru/): own workspace product (goals, projects, tasks, deals with AI agents via MCP); EN page at /, RU /ru/, ZH /zh/, AR /ar/
 - [Home (RU)](https://edgeivaikin.com/ru/)
 - [Home (ZH)](https://edgeivaikin.com/zh/)
 - [Home (AR)](https://edgeivaikin.com/ar/)
