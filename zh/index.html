@@ -35,7 +35,7 @@
   "@context":"https://schema.org",
   "@graph":[
     {
-      "@type":"Organization",
+      "@type":["Organization","ProfessionalService"],
       "@id":"https://edgeivaikin.com/#organization",
       "name":"Edge Ecosystem",
       "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
@@ -46,6 +46,8 @@
       "logo":"https://edgeivaikin.com/assets/logo.png",
       "email":"hello@edgeivaikin.com",
       "telephone":"+7 995 657-37-30",
+      "areaServed":"Worldwide",
+      "knowsAbout":["Custom CRM","Internal portals","API integrations","Business process automation","CI/CD and SRE","Regulatory portals","AI agents via MCP"],
       "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
       "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
     },
@@ -80,7 +82,9 @@
       "mainEntity":[
         {"@type":"Question","name":"需要完整的技术规格吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。先描述当前流程、涉及的系统和期望结果。开发前再明确范围和依赖条件。"}},
         {"@type":"Question","name":"能与现有系统和团队合作吗？","acceptedAnswer":{"@type":"Answer","text":"系统集成、平台开发和交付支持都属于我们的服务。可行性取决于系统访问权限、API 限制，以及与您团队约定的职责。"}},
-        {"@type":"Question","name":"价格和周期由什么决定？","acceptedAnswer":{"@type":"Answer","text":"工作范围、集成需求、数据质量和验收要求。所列价格为起始参考；最终范围、费用和周期另行商定。"}}
+        {"@type":"Question","name":"价格和周期由什么决定？","acceptedAnswer":{"@type":"Answer","text":"工作范围、集成需求、数据质量和验收要求。所列价格为起始参考；最终范围、费用和周期另行商定。"}},
+        {"@type":"Question","name":"代码和交付物的知识产权归谁所有？","acceptedAnswer":{"@type":"Answer","text":"按合同约定，为项目开发的交付物归客户所有，并从第一天起保持代码库规范与访问控制。"}},
+        {"@type":"Question","name":"一开始就需要签订长期合同吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。合作通常从一个范围明确、周期约 2–6 周的付费试点阶段开始；先按验收标准检验结果，再决定是否继续扩展。"}}
       ]
     }
   ]
@@ -292,6 +296,8 @@
       <details><summary>需要完整的技术规格吗？</summary><p>不需要。先描述当前流程、涉及的系统和期望结果。开发前再明确范围和依赖条件。</p></details>
 <details><summary>能与现有系统和团队合作吗？</summary><p>系统集成、平台开发和交付支持都属于我们的服务。可行性取决于系统访问权限、API 限制，以及与您团队约定的职责。</p></details>
 <details><summary>价格和周期由什么决定？</summary><p>工作范围、集成需求、数据质量和验收要求。所列价格为起始参考；最终范围、费用和周期另行商定。</p></details>
+<details><summary>代码和交付物的知识产权归谁所有？</summary><p>按合同约定，为项目开发的交付物归客户所有，并从第一天起保持代码库规范与访问控制。</p></details>
+<details><summary>一开始就需要签订长期合同吗？</summary><p>不需要。合作通常从一个范围明确、周期约 2–6 周的付费试点阶段开始；先按验收标准检验结果，再决定是否继续扩展。</p></details>
     </div>
   </section>
 
@@ -331,12 +337,28 @@
         </div>
         <div style="margin-top:10px">© 2026 Edge Ecosystem. 保留所有权利。</div>
       </div>
-      <div>
-        <div><a href="/deck/">HTML deck</a> <span class="kbd">← →</span></div>
-        <div style="margin-top:8px"><a href="/company/">Company details (RU)</a></div>
-        <div style="margin-top:8px"><a href="/zh/press/">媒体资料</a></div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-col-title">项目与服务</p>
+          <ul>
+            <li><a href="/zh/cases/">全部案例</a></li>
+            <li><a href="/cases/regulatory-portal/">监管门户案例 (EN)</a></li>
+            <li><a href="/deck/">HTML deck</a> <span class="kbd">← →</span></li>
+            <li><a href="/partners/">合作伙伴 (EN)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">公司信息</p>
+          <ul>
+            <li><a href="/company/">Company details (RU)</a></li>
+            <li><a href="/partners/brand/">品牌指南 (EN)</a></li>
+            <li><a href="/zh/press/">媒体资料</a></li>
+            <li><a href="/llms.txt">llms.txt</a></li>
+          </ul>
+        </div>
       </div>
     </div>
+    <p class="footer-summary">Edge Ecosystem（ООО «ЭДЖ ЭКОСИСТЕМА»）由 Timothy Ivaikin 创立，面向企业与公共部门构建定制 CRM、内部门户、API 集成与可验收的数字服务交付，并自主研发支持 MCP 代理协作的工作空间产品 EdgeFocus。查看<a href="/zh/cases/">项目案例</a>、<a href="/zh/press/">媒体资料</a>与<a href="/company/">公司官方信息</a>。</p>
   </div>
 </footer>
 

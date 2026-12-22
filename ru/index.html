@@ -35,7 +35,7 @@
   "@context":"https://schema.org",
   "@graph":[
     {
-      "@type":"Organization",
+      "@type":["Organization","ProfessionalService"],
       "@id":"https://edgeivaikin.com/#organization",
       "name":"Edge Ecosystem",
       "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
@@ -46,6 +46,8 @@
       "logo":"https://edgeivaikin.com/assets/logo.png",
       "email":"hello@edgeivaikin.com",
       "telephone":"+7 995 657-37-30",
+      "areaServed":"Worldwide",
+      "knowsAbout":["Заказные CRM","Корпоративные порталы","API-интеграции","Автоматизация процессов","CI/CD и SRE","Регуляторные порталы","ИИ-агенты через MCP"],
       "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
       "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
     },
@@ -80,7 +82,9 @@
       "mainEntity":[
         {"@type":"Question","name":"Нужно ли готовое техническое задание?","acceptedAnswer":{"@type":"Answer","text":"Нет. Для начала достаточно описать процесс, задействованные системы и нужный результат. Объём работ и зависимости уточняются до разработки."}},
         {"@type":"Question","name":"Можно работать с нашими системами и командой?","acceptedAnswer":{"@type":"Answer","text":"Да, интеграции, платформы и поддержка поставки входят в наши услуги. Возможность подключения зависит от доступов, ограничений API и распределения ответственности с вашей командой."}},
-        {"@type":"Question","name":"От чего зависят стоимость и сроки?","acceptedAnswer":{"@type":"Answer","text":"От объёма работ, интеграций, качества данных и требований к приёмке. Указанные цены — ориентиры «от»; итоговый объём, стоимость и сроки согласуются отдельно."}}
+        {"@type":"Question","name":"От чего зависят стоимость и сроки?","acceptedAnswer":{"@type":"Answer","text":"От объёма работ, интеграций, качества данных и требований к приёмке. Указанные цены — ориентиры «от»; итоговый объём, стоимость и сроки согласуются отдельно."}},
+        {"@type":"Question","name":"Кому принадлежат код и результаты работ?","acceptedAnswer":{"@type":"Answer","text":"Результаты, созданные для вашего проекта, передаются заказчику по договору — с порядком в репозиториях и контролем доступа с первого дня."}},
+        {"@type":"Question","name":"Нужно ли сразу подписывать долгосрочный контракт?","acceptedAnswer":{"@type":"Answer","text":"Нет. Работа начинается с одного ограниченного платного этапа (2–6 недель) с понятными критериями приёмки. Сначала вы оцениваете результат, затем решаете, что развивать дальше."}}
       ]
     }
   ]
@@ -310,6 +314,8 @@
       <details><summary>Нужно ли готовое техническое задание?</summary><p>Нет. Для начала достаточно описать процесс, задействованные системы и нужный результат. Объём работ и зависимости уточняются до разработки.</p></details>
 <details><summary>Можно работать с нашими системами и командой?</summary><p>Да, интеграции, платформы и поддержка поставки входят в наши услуги. Возможность подключения зависит от доступов, ограничений API и распределения ответственности с вашей командой.</p></details>
 <details><summary>От чего зависят стоимость и сроки?</summary><p>От объёма работ, интеграций, качества данных и требований к приёмке. Указанные цены — ориентиры «от»; итоговый объём, стоимость и сроки согласуются отдельно.</p></details>
+<details><summary>Кому принадлежат код и результаты работ?</summary><p>Результаты, созданные для вашего проекта, передаются заказчику по договору — с порядком в репозиториях и контролем доступа с первого дня.</p></details>
+<details><summary>Нужно ли сразу подписывать долгосрочный контракт?</summary><p>Нет. Работа начинается с одного ограниченного платного этапа (2–6 недель) с понятными критериями приёмки. Сначала вы оцениваете результат, затем решаете, что развивать дальше.</p></details>
     </div>
   </section>
 
@@ -377,12 +383,32 @@
         </div>
         <div style="margin-top:10px">© 2026 Edge Ecosystem. Все права защищены.</div>
       </div>
-      <div>
-        <div><a href="/deck/">Презентация (HTML)</a> <span class="kbd">← →</span></div>
-        <div style="margin-top:8px"><a href="/company/">Сведения о компании</a></div>
-        <div style="margin-top:8px"><a href="/ru/press/">Для СМИ</a></div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-col-title">Услуги и кейсы</p>
+          <ul>
+            <li><a href="/ru/cases/">Все кейсы</a></li>
+            <li><a href="/ru/cases/regulatory-portal/">Кейс: регуляторный портал</a></li>
+            <li><a href="/ru/automation-ai/">Автоматизация и ИИ</a></li>
+            <li><a href="/ru/anticrisis/">Антикризисное управление</a></li>
+            <li><a href="/ru/session/">Индивидуальная сессия</a></li>
+            <li><a href="/ru/insights/stalled-project/">Если проект застрял</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Компания</p>
+          <ul>
+            <li><a href="/deck/">Презентация (HTML)</a> <span class="kbd">← →</span></li>
+            <li><a href="/company/">Сведения о компании</a></li>
+            <li><a href="/ru/partners/">Партнёрам</a></li>
+            <li><a href="/ru/partners/brand/">Бренд-гайд</a></li>
+            <li><a href="/ru/press/">Для СМИ</a></li>
+            <li><a href="/llms.txt">llms.txt</a></li>
+          </ul>
+        </div>
       </div>
     </div>
+    <p class="footer-summary">Edge Ecosystem (ООО «ЭДЖ ЭКОСИСТЕМА»), основанная Тимофеем Ивайкиным, создаёт заказные CRM, корпоративные и <a href="/ru/cases/regulatory-portal/">регуляторные порталы</a>, API-интеграции и выстраивает предсказуемую поставку цифровых услуг для бизнеса и госсектора. Работа начинается с ограниченного платного пилота с понятными критериями приёмки; команда также развивает собственный продукт EdgeFocus с ИИ-агентами через MCP. Смотрите <a href="/ru/cases/">кейсы</a>, <a href="/ru/anticrisis/">антикризисную диагностику</a> и <a href="/company/">официальные сведения о компании</a>.</p>
   </div>
 </footer>
 

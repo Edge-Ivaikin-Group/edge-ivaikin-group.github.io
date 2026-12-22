@@ -36,7 +36,7 @@
   "@context":"https://schema.org",
   "@graph":[
     {
-      "@type":"Organization",
+      "@type":["Organization","ProfessionalService"],
       "@id":"https://edgeivaikin.com/#organization",
       "name":"Edge Ecosystem",
       "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
@@ -47,6 +47,8 @@
       "logo":"https://edgeivaikin.com/assets/logo.png",
       "email":"hello@edgeivaikin.com",
       "telephone":"+7 995 657-37-30",
+      "areaServed":"Worldwide",
+      "knowsAbout":["Custom CRM","Internal portals","API integrations","Business process automation","CI/CD and SRE","Regulatory portals","AI agents via MCP"],
       "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
       "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
     },
@@ -81,7 +83,9 @@
       "mainEntity":[
         {"@type":"Question","name":"Do we need a finished specification?","acceptedAnswer":{"@type":"Answer","text":"No. Start with the current process, the systems involved and the result you want. Scope and dependencies are clarified before development."}},
         {"@type":"Question","name":"Can you work with our existing systems and team?","acceptedAnswer":{"@type":"Answer","text":"Integration, platforms and delivery support are part of our services. Feasibility depends on system access, API limits and the responsibilities agreed with your team."}},
-        {"@type":"Question","name":"What determines the price and timeline?","acceptedAnswer":{"@type":"Answer","text":"Scope, integrations, data quality and acceptance requirements. The published prices are starting points; the final scope, cost and timeline are agreed separately."}}
+        {"@type":"Question","name":"What determines the price and timeline?","acceptedAnswer":{"@type":"Answer","text":"Scope, integrations, data quality and acceptance requirements. The published prices are starting points; the final scope, cost and timeline are agreed separately."}},
+        {"@type":"Question","name":"Who owns the code and deliverables?","acceptedAnswer":{"@type":"Answer","text":"Deliverables created for your project belong to the client under the agreed contract, with repository discipline and controlled access from day one."}},
+        {"@type":"Question","name":"Do we have to commit to a long-term contract upfront?","acceptedAnswer":{"@type":"Answer","text":"No. Most engagements start with one bounded paid stage (2–6 weeks) with clear acceptance criteria. You review the result first, then decide whether to expand."}}
       ]
     }
   ]
@@ -314,6 +318,8 @@
       <details><summary>Do we need a finished specification?</summary><p>No. Start with the current process, the systems involved and the result you want. Scope and dependencies are clarified before development.</p></details>
 <details><summary>Can you work with our existing systems and team?</summary><p>Integration, platforms and delivery support are part of our services. Feasibility depends on system access, API limits and the responsibilities agreed with your team.</p></details>
 <details><summary>What determines the price and timeline?</summary><p>Scope, integrations, data quality and acceptance requirements. The published prices are starting points; the final scope, cost and timeline are agreed separately.</p></details>
+<details><summary>Who owns the code and deliverables?</summary><p>Deliverables created for your project belong to the client under the agreed contract, with repository discipline and controlled access from day one.</p></details>
+<details><summary>Do we have to commit to a long-term contract upfront?</summary><p>No. Most engagements start with one bounded paid stage (2–6 weeks) with clear acceptance criteria. You review the result first, then decide whether to expand.</p></details>
     </div>
   </section>
 
@@ -357,12 +363,28 @@
         </div>
         <div style="margin-top:10px">© 2026 Edge Ecosystem. All rights reserved.</div>
       </div>
-      <div>
-        <div><a href="/deck/">HTML deck</a> <span class="kbd">← →</span></div>
-        <div style="margin-top:8px"><a href="/company/">Company details (RU)</a></div>
-        <div style="margin-top:8px"><a href="/press/">Press &amp; media</a></div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-col-title">Work</p>
+          <ul>
+            <li><a href="/cases/">All cases</a></li>
+            <li><a href="/cases/regulatory-portal/">Regulatory portal case</a></li>
+            <li><a href="/deck/">HTML deck</a> <span class="kbd">← →</span></li>
+            <li><a href="/partners/">Partners</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Company</p>
+          <ul>
+            <li><a href="/company/">Company details (RU)</a></li>
+            <li><a href="/partners/brand/">Brand guide</a></li>
+            <li><a href="/press/">Press &amp; media</a></li>
+            <li><a href="/llms.txt">llms.txt</a></li>
+          </ul>
+        </div>
       </div>
     </div>
+    <p class="footer-summary">Edge Ecosystem (ООО «ЭДЖ ЭКОСИСТЕМА»), founded by Timothy Ivaikin, builds custom CRM, internal and <a href="/cases/regulatory-portal/">regulatory portals</a>, API integrations, and reliable software delivery for B2B and public-sector organizations. Work starts with a bounded paid pilot with clear acceptance criteria; the team also develops its own workspace product, EdgeFocus, with AI agents via MCP. Explore <a href="/cases/">case studies</a>, <a href="/partners/">partnership tracks</a>, or <a href="/company/">official company details</a>.</p>
   </div>
 </footer>
 

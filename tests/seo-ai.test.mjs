@@ -34,16 +34,21 @@ test('all JSON-LD blocks across the site parse cleanly', async () => {
   }
 });
 
-test('all four homepages expose Organization, WebSite, Service and FAQPage matching visible FAQ', async () => {
+function nodeTypes(nodes) {
+  return new Set(nodes.flatMap((n) => (Array.isArray(n['@type']) ? n['@type'] : [n['@type']])));
+}
+
+test('all four homepages expose Organization, ProfessionalService, WebSite, Service and FAQPage matching visible FAQ', async () => {
   for (const file of ['index.html', 'ru/index.html', 'zh/index.html', 'ar/index.html']) {
     const html = await readFile(path.join(root, file), 'utf8');
     const nodes = ldNodes(html);
-    const types = new Set(nodes.map((n) => n['@type']));
-    for (const req of ['Organization', 'WebSite', 'Service', 'FAQPage']) {
+    const types = nodeTypes(nodes);
+    for (const req of ['Organization', 'ProfessionalService', 'WebSite', 'Service', 'FAQPage']) {
       assert.ok(types.has(req), `${file} missing ${req} JSON-LD`);
     }
     const faq = nodes.find((n) => n['@type'] === 'FAQPage');
     const visibleQs = [...html.matchAll(/<summary>([^<]+)<\/summary>/gi)].map((m) => m[1].trim());
+    assert.ok(visibleQs.length >= 5, `${file} exposes expanded buyer FAQ`);
     assert.deepEqual(faq.mainEntity.map((q) => q.name), visibleQs, `${file} FAQPage matches visible FAQ`);
   }
 });
@@ -51,8 +56,8 @@ test('all four homepages expose Organization, WebSite, Service and FAQPage match
 test('company page has an H1 and Organization/AboutPage JSON-LD; cases pages have CollectionPage and concise EN/RU descriptions', async () => {
   const company = await readFile(path.join(root, 'company/index.html'), 'utf8');
   assert.match(company, /<h1\b[^>]*>Сведения о компании<\/h1>/);
-  const companyTypes = new Set(ldNodes(company).map((n) => n['@type']));
-  assert.ok(companyTypes.has('Organization') && companyTypes.has('AboutPage'));
+  const companyTypes = nodeTypes(ldNodes(company));
+  assert.ok(companyTypes.has('Organization') && companyTypes.has('ProfessionalService') && companyTypes.has('AboutPage'));
 
   for (const file of ['cases/index.html', 'ru/cases/index.html', 'zh/cases/index.html', 'ar/cases/index.html']) {
     const html = await readFile(path.join(root, file), 'utf8');

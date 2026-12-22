@@ -35,7 +35,7 @@
   "@context":"https://schema.org",
   "@graph":[
     {
-      "@type":"Organization",
+      "@type":["Organization","ProfessionalService"],
       "@id":"https://edgeivaikin.com/#organization",
       "name":"Edge Ecosystem",
       "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
@@ -46,6 +46,8 @@
       "logo":"https://edgeivaikin.com/assets/logo.png",
       "email":"hello@edgeivaikin.com",
       "telephone":"+7 995 657-37-30",
+      "areaServed":"Worldwide",
+      "knowsAbout":["Custom CRM","Internal portals","API integrations","Business process automation","CI/CD and SRE","Regulatory portals","AI agents via MCP"],
       "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
       "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
     },
@@ -80,7 +82,9 @@
       "mainEntity":[
         {"@type":"Question","name":"هل نحتاج إلى مواصفات تقنية مكتملة؟","acceptedAnswer":{"@type":"Answer","text":"لا. ابدأ بوصف العملية الحالية والأنظمة المعنية والنتيجة المطلوبة. نوضّح النطاق والمتطلبات قبل التطوير."}},
         {"@type":"Question","name":"هل يمكنكم العمل مع أنظمتنا وفريقنا الحالي؟","acceptedAnswer":{"@type":"Answer","text":"تشمل خدماتنا التكامل والمنصات ودعم التسليم. تعتمد الإمكانية على صلاحيات الوصول وقيود API والمسؤوليات المتفق عليها مع فريقكم."}},
-        {"@type":"Question","name":"ما الذي يحدّد السعر والمدة؟","acceptedAnswer":{"@type":"Answer","text":"نطاق العمل والتكاملات وجودة البيانات ومتطلبات القبول. الأسعار المنشورة تبدأ من القيم المذكورة؛ ويُتفق على النطاق والتكلفة والمدة النهائية بشكل منفصل."}}
+        {"@type":"Question","name":"ما الذي يحدّد السعر والمدة؟","acceptedAnswer":{"@type":"Answer","text":"نطاق العمل والتكاملات وجودة البيانات ومتطلبات القبول. الأسعار المنشورة تبدأ من القيم المذكورة؛ ويُتفق على النطاق والتكلفة والمدة النهائية بشكل منفصل."}},
+        {"@type":"Question","name":"لمن تعود ملكية الشيفرة البرمجية والتسليمات؟","acceptedAnswer":{"@type":"Answer","text":"تعود ملكية التسليمات المنفّذة لمشروعكم إلى العميل وفق العقد المتفق عليه، مع انضباط المستودعات والتحكم بالصلاحيات منذ اليوم الأول."}},
+        {"@type":"Question","name":"هل يلزم الالتزام بعقد طويل الأمد منذ البداية؟","acceptedAnswer":{"@type":"Answer","text":"لا. يبدأ العمل عادةً بمرحلة تجريبية مدفوعة محددة النطاق (2–6 أسابيع) بمعايير قبول واضحة، وتقيّمون النتيجة أولاً قبل اتخاذ قرار التوسع."}}
       ]
     }
   ]
@@ -292,6 +296,8 @@
       <details><summary>هل نحتاج إلى مواصفات تقنية مكتملة؟</summary><p>لا. ابدأ بوصف العملية الحالية والأنظمة المعنية والنتيجة المطلوبة. نوضّح النطاق والمتطلبات قبل التطوير.</p></details>
 <details><summary>هل يمكنكم العمل مع أنظمتنا وفريقنا الحالي؟</summary><p>تشمل خدماتنا التكامل والمنصات ودعم التسليم. تعتمد الإمكانية على صلاحيات الوصول وقيود API والمسؤوليات المتفق عليها مع فريقكم.</p></details>
 <details><summary>ما الذي يحدّد السعر والمدة؟</summary><p>نطاق العمل والتكاملات وجودة البيانات ومتطلبات القبول. الأسعار المنشورة تبدأ من القيم المذكورة؛ ويُتفق على النطاق والتكلفة والمدة النهائية بشكل منفصل.</p></details>
+<details><summary>لمن تعود ملكية الشيفرة البرمجية والتسليمات؟</summary><p>تعود ملكية التسليمات المنفّذة لمشروعكم إلى العميل وفق العقد المتفق عليه، مع انضباط المستودعات والتحكم بالصلاحيات منذ اليوم الأول.</p></details>
+<details><summary>هل يلزم الالتزام بعقد طويل الأمد منذ البداية؟</summary><p>لا. يبدأ العمل عادةً بمرحلة تجريبية مدفوعة محددة النطاق (2–6 أسابيع) بمعايير قبول واضحة، وتقيّمون النتيجة أولاً قبل اتخاذ قرار التوسع.</p></details>
     </div>
   </section>
 
@@ -331,12 +337,28 @@
         </div>
         <div style="margin-top:10px">© 2026 Edge Ecosystem. جميع الحقوق محفوظة.</div>
       </div>
-      <div>
-        <div><a href="/deck/">HTML deck</a> <span class="kbd">← →</span></div>
-        <div style="margin-top:8px"><a href="/company/">Company details (RU)</a></div>
-        <div style="margin-top:8px"><a href="/ar/press/">للإعلام</a></div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-col-title">الأعمال</p>
+          <ul>
+            <li><a href="/ar/cases/">كل الحالات</a></li>
+            <li><a href="/cases/regulatory-portal/">بوابة تنظيمية (EN)</a></li>
+            <li><a href="/deck/">HTML deck</a> <span class="kbd">← →</span></li>
+            <li><a href="/partners/">الشركاء (EN)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">الشركة</p>
+          <ul>
+            <li><a href="/company/">Company details (RU)</a></li>
+            <li><a href="/partners/brand/">دليل الهوية (EN)</a></li>
+            <li><a href="/ar/press/">للإعلام</a></li>
+            <li><a href="/llms.txt">llms.txt</a></li>
+          </ul>
+        </div>
       </div>
     </div>
+    <p class="footer-summary">تبني Edge Ecosystem (ООО «ЭДЖ ЭКОСИСТЕМА») التي أسسها تيموفي إيفايكين أنظمة CRM مخصصة وبوابات داخلية وتنظيمية وتكاملات API وتسليماً برمجياً موثوقاً للشركات والقطاع العام، كما تطور منتجها EdgeFocus مع وكلاء الذكاء الاصطناعي عبر MCP. اطّلع على <a href="/ar/cases/">دراسات الحالة</a> أو <a href="/ar/press/">المواد الإعلامية</a> أو <a href="/company/">بيانات الشركة</a>.</p>
   </div>
 </footer>
 
