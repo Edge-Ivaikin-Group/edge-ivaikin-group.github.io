@@ -23,7 +23,7 @@
   outline-offset: 5px;
 }
 .landing [id] { scroll-margin-block-start: 140px; }
-.landing .nav { height: auto; min-height: 72px; flex-wrap: wrap; gap: 4px 20px; }
+.landing .nav { height: auto; min-height: 72px; flex-wrap: wrap; gap: 4px 20px; padding-block: 10px 4px; }
 .landing .navlinks { order: 3; flex: 1 0 100%; justify-content: space-between; gap: 22px; padding-block: 0 8px; }
 .landing .navlinks a { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; min-width: 44px; min-height: 44px; white-space: nowrap; }
 .landing .navlinks a[href="#contact"] { color: var(--action); font-weight: 650; }
@@ -31,7 +31,8 @@
 .landing .lang a { min-width: 44px; }
 .landing .hero { padding-block: 50px 40px; }
 .landing .grid2 { grid-template-columns: minmax(0, 1.35fr) minmax(0, .8fr); gap: 56px; align-items: start; }
-.landing .hero-eyebrow { margin: 0; color: var(--action); font-size: 14px; line-height: 1.5; }
+.landing .hero-eyebrow, .landing .eyebrow { margin: 0 0 10px; color: var(--action); font-size: 14px; line-height: 1.5; }
+.landing .hero-eyebrow { margin-bottom: 0; }
 .landing h1 { font-size: clamp(36px, 4.4vw, 56px); line-height: 1.08; margin-block: 16px 20px; text-wrap: balance; }
 .landing .subtitle { font-size: 18px; line-height: 1.6; max-width: 55ch; margin-block: 0; }
 .landing .btn { min-height: 48px; text-align: center; font-weight: 550; }
@@ -45,7 +46,12 @@
 .landing .first-stage li::marker { color: var(--action); font-weight: 650; }
 .landing .first-stage h3 { font-size: 15px; margin: 0 0 6px; }
 .landing .first-stage p { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0; }
-.landing .text-link { color: var(--action); text-decoration: underline; text-underline-offset: 4px; line-height: 1.6; }
+.landing .text-link, .landing main p a:not(.btn), .landing main li a:not(.btn) { color: var(--action); text-decoration: underline; text-underline-offset: 4px; line-height: 1.6; }
+.landing .cards3 .mini, .landing .split .mini { display: flex; flex-direction: column; }
+.landing .mini .tagrow { margin-top: auto; padding-top: 14px; }
+.landing #pricing .cards3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.landing #pricing .mini .big { font-size: 24px; color: var(--action); margin: 4px 0 10px; }
+.landing #pricing .btn { margin-bottom: 12px; }
 .landing .mini .situation { font-size: 20px; line-height: 1.35; font-weight: 650; color: var(--fg); margin-block: 0 20px; }
 .landing #capabilities .mini h3 { color: var(--action); font-size: 14px; }
 .landing .scope-note { max-width: 75ch; font-size: 14px; line-height: 1.6; color: var(--muted); margin-block: 20px; }
@@ -90,8 +96,14 @@
   .landing .hero { padding-block-start: 32px; }
   .landing .section { padding-block: 36px; }
 }
-@media (max-width: 340px) {
-  .landing .nav { padding-block: 10px 2px; }
+@media (max-width: 720px) {
+  .landing #pricing .cards3 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 400px) {
+  .landing .container { padding-inline: 14px; }
+  .landing .nav { gap: 4px 8px; }
+  .landing .lang { padding: 0 2px; }
+  .landing .lang a { min-width: 35px; }
 }
 @media (max-width: 540px) {
   .landing .hero { padding-block-start: 24px; }

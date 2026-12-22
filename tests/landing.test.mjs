@@ -208,3 +208,17 @@ test('published pricing still gives the existing price anchors', async () => {
     for (const price of prices) assert.ok(pricing.includes(price), `${file} retains ${price}`);
   }
 });
+
+test('homepages keep balanced div markup, footer links inside container and clean layout rules', async () => {
+  for (const locale of locales) {
+    const html = await readFile(path.join(root, locale.file), 'utf8');
+    const opens = (html.match(/<div\b/gi) || []).length;
+    const closes = (html.match(/<\/div>/gi) || []).length;
+    assert.equal(opens, closes, `${locale.file} has balanced <div> tags`);
+    const footer = elements(html, 'footer')[0]?.body ?? '';
+    assert.doesNotMatch(footer, /<\/div>\s*<p><a\b/i, `${locale.file} keeps footer links inside .container`);
+  }
+  const styles = await readFile(path.join(root, 'assets/styles.css'), 'utf8');
+  assert.doesNotMatch(styles, /html\[dir="rtl"\]\s*\.nav\s*\{[^}]*row-reverse/, 'RTL nav does not double-reverse flex direction');
+  assert.match(styles, /\.badge\{[^}]*flex:\s*0\s+0\s+28px/, 'step badges do not shrink in flex rows');
+});

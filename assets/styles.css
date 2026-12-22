@@ -38,7 +38,7 @@ body{
   position:fixed;
   inset:0;
   pointer-events:none;
-  z-index:-1;
+  z-index:-2;
   background-color: var(--bg);
   background-image:
     radial-gradient(circle, rgba(0,229,255,.26), transparent 60%),
@@ -66,6 +66,7 @@ body{
   position:fixed;
   inset:-2px;
   pointer-events:none;
+  z-index:-1;
   background-image:
     linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
@@ -197,6 +198,7 @@ h1{
   border:1px solid rgba(255,255,255,.10);
 }
 .mini h3{margin:0 0 8px; font-size:16px}
+.mini .big{margin:4px 0 10px; font-size:22px; font-weight:700; line-height:1.25; color:var(--fg)}
 .mini p{margin:0; color:var(--muted); line-height:1.55; font-size:14px}
 .tagrow{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
 .tag{
@@ -216,14 +218,16 @@ h1{
   background:rgba(255,255,255,.04);
 }
 .badge{
+  flex:0 0 28px;
   width:28px; height:28px; border-radius:10px;
   display:flex; align-items:center; justify-content:center;
-  font-family:var(--mono);
+  font-family:var(--mono); font-size:13px;
   background: rgba(0,229,255,.14);
   border:1px solid rgba(0,229,255,.25);
   color: var(--accent);
 }
-.step b{display:block}
+.step b{display:block; margin-bottom:4px; color:var(--fg)}
+.step b + br{display:none}
 .step div{color:var(--muted); font-size:14px; line-height:1.55}
 .split{
   display:grid; grid-template-columns: 1fr 1fr; gap:14px;
@@ -256,5 +260,4 @@ h1{
 
 html[dir="rtl"] body{font-family: var(--sans)}
 html[dir="rtl"] .brand{letter-spacing:.08em}
-html[dir="rtl"] .nav{flex-direction:row-reverse}
 html[dir="rtl"] .cta{justify-content:flex-start}
