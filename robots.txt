@@ -1,5 +1,36 @@
+User-agent: OAI-SearchBot
+Disallow: /offer/
+Disallow: /assets/og/template.html
+Allow: /
+
+User-agent: ChatGPT-User
+Disallow: /offer/
+Disallow: /assets/og/template.html
+Allow: /
+
+User-agent: GPTBot
+Disallow: /offer/
+Disallow: /assets/og/template.html
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /offer/
+Disallow: /assets/og/template.html
+Allow: /
+
+User-agent: Claude-SearchBot
+Disallow: /offer/
+Disallow: /assets/og/template.html
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /offer/
+Disallow: /assets/og/template.html
+Allow: /
+
 User-agent: *
 Disallow: /offer/
+Disallow: /assets/og/template.html
 Allow: /
 
 Sitemap: https://edgeivaikin.com/sitemap.xml

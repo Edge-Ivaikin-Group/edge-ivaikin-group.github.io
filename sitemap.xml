@@ -3,63 +3,147 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://edgeivaikin.com/</loc>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://edgeivaikin.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/"/>
   </url>
-  <url><loc>https://edgeivaikin.com/ru/</loc></url>
+  <url>
+    <loc>https://edgeivaikin.com/ru/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://edgeivaikin.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/zh/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://edgeivaikin.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/ar/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://edgeivaikin.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/"/>
+  </url>
   <url><loc>https://edgeivaikin.com/ru/automation-ai/</loc></url>
   <url><loc>https://edgeivaikin.com/ru/anticrisis/</loc></url>
   <url><loc>https://edgeivaikin.com/ru/insights/team-rhythm/</loc></url>
   <url><loc>https://edgeivaikin.com/ru/insights/stalled-project/</loc></url>
-  <url><loc>https://edgeivaikin.com/zh/</loc></url>
-  <url><loc>https://edgeivaikin.com/ar/</loc></url>
   <url><loc>https://edgeivaikin.com/deck/</loc></url>
-  <url><loc>https://edgeivaikin.com/company/</loc></url>
-  <url><loc>https://edgeivaikin.com/partners/</loc>
+  <url><loc>https://edgeivaikin.com/company/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://edgeivaikin.com/edge/</loc></url>
+  <url>
+    <loc>https://edgeivaikin.com/partners/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/partners/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/partners/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/partners/"/>
   </url>
-  <url><loc>https://edgeivaikin.com/ru/partners/</loc>
+  <url>
+    <loc>https://edgeivaikin.com/ru/partners/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/partners/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/partners/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/partners/"/>
   </url>
-  <url><loc>https://edgeivaikin.com/partners/brand/</loc>
+  <url>
+    <loc>https://edgeivaikin.com/partners/brand/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/partners/brand/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/partners/brand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/partners/brand/"/>
   </url>
-  <url><loc>https://edgeivaikin.com/ru/partners/brand/</loc>
+  <url>
+    <loc>https://edgeivaikin.com/ru/partners/brand/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/partners/brand/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/partners/brand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/partners/brand/"/>
   </url>
-<url><loc>https://edgeivaikin.com/cases/</loc></url>
-  <url><loc>https://edgeivaikin.com/ru/cases/</loc></url>
-  <url><loc>https://edgeivaikin.com/zh/cases/</loc></url>
-  <url><loc>https://edgeivaikin.com/ar/cases/</loc></url>
-  <url><loc>https://edgeivaikin.com/cases/regulatory-portal/</loc>
+  <url>
+    <loc>https://edgeivaikin.com/cases/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/cases/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://edgeivaikin.com/zh/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/cases/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/ru/cases/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/cases/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://edgeivaikin.com/zh/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/cases/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/zh/cases/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/cases/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://edgeivaikin.com/zh/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/cases/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/ar/cases/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/cases/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://edgeivaikin.com/zh/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/cases/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/cases/regulatory-portal/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/cases/regulatory-portal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/cases/regulatory-portal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/cases/regulatory-portal/"/>
   </url>
-  <url><loc>https://edgeivaikin.com/ru/cases/regulatory-portal/</loc>
+  <url>
+    <loc>https://edgeivaikin.com/ru/cases/regulatory-portal/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/cases/regulatory-portal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/cases/regulatory-portal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/cases/regulatory-portal/"/>
   </url>
-<url><loc>https://edgeivaikin.com/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/press/"/><xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/press/"/><xhtml:link rel="alternate" hreflang="zh" href="https://edgeivaikin.com/zh/press/"/><xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/press/"/></url>
-<url><loc>https://edgeivaikin.com/ru/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/press/"/><xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/press/"/><xhtml:link rel="alternate" hreflang="zh" href="https://edgeivaikin.com/zh/press/"/><xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/press/"/></url>
-<url><loc>https://edgeivaikin.com/zh/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/press/"/><xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/press/"/><xhtml:link rel="alternate" hreflang="zh" href="https://edgeivaikin.com/zh/press/"/><xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/press/"/></url>
-<url><loc>https://edgeivaikin.com/ar/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/press/"/><xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/press/"/><xhtml:link rel="alternate" hreflang="zh" href="https://edgeivaikin.com/zh/press/"/><xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/press/"/></url>
+  <url><loc>https://edgeivaikin.com/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/press/"/><xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/press/"/><xhtml:link rel="alternate" hreflang="zh" href="https://edgeivaikin.com/zh/press/"/><xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/press/"/></url>
+  <url><loc>https://edgeivaikin.com/ru/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/press/"/><xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/press/"/><xhtml:link rel="alternate" hreflang="zh" href="https://edgeivaikin.com/zh/press/"/><xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/press/"/></url>
+  <url><loc>https://edgeivaikin.com/zh/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/press/"/><xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/press/"/><xhtml:link rel="alternate" hreflang="zh" href="https://edgeivaikin.com/zh/press/"/><xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/press/"/></url>
+  <url><loc>https://edgeivaikin.com/ar/press/</loc><xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/press/"/><xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/press/"/><xhtml:link rel="alternate" hreflang="zh" href="https://edgeivaikin.com/zh/press/"/><xhtml:link rel="alternate" hreflang="ar" href="https://edgeivaikin.com/ar/press/"/></url>
   <url><loc>https://edgeivaikin.com/ru/session/</loc></url>
   <url><loc>https://edgeivaikin.com/ru/legal/session-oferta/</loc></url>
-  <url><loc>https://edgeivaikin.com/ladder/1/</loc></url>
-  <url><loc>https://edgeivaikin.com/ladder/4/</loc></url>
-  <url><loc>https://edgeivaikin.com/ru/ladder/1/</loc></url>
-  <url><loc>https://edgeivaikin.com/ru/ladder/4/</loc></url>
+  <url>
+    <loc>https://edgeivaikin.com/ladder/1/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/ladder/1/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/ladder/1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/ladder/1/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/ru/ladder/1/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/ladder/1/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/ladder/1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/ladder/1/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/ladder/4/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/ladder/4/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/ladder/4/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/ladder/4/"/>
+  </url>
+  <url>
+    <loc>https://edgeivaikin.com/ru/ladder/4/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgeivaikin.com/ladder/4/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://edgeivaikin.com/ru/ladder/4/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgeivaikin.com/ladder/4/"/>
+  </url>
 </urlset>

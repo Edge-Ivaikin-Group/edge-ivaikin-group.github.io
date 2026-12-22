@@ -33,19 +33,57 @@
   <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"Organization",
-  "@id":"https://edgeivaikin.com/#organization",
-  "name":"Edge Ecosystem",
-  "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
-  "taxID":"9707054215",
-  "identifier":{"@type":"PropertyValue","propertyID":"ОГРН","value":"1257700561590"},
-  "foundingDate":"2025-12-16",
-  "url":"https://edgeivaikin.com/",
-  "logo":"https://edgeivaikin.com/assets/logo.png",
-  "email":"hello@edgeivaikin.com",
-  "telephone":"+7 995 657-37-30",
-  "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
-  "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://edgeivaikin.com/#organization",
+      "name":"Edge Ecosystem",
+      "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
+      "taxID":"9707054215",
+      "identifier":{"@type":"PropertyValue","propertyID":"ОГРН","value":"1257700561590"},
+      "foundingDate":"2025-12-16",
+      "url":"https://edgeivaikin.com/",
+      "logo":"https://edgeivaikin.com/assets/logo.png",
+      "email":"hello@edgeivaikin.com",
+      "telephone":"+7 995 657-37-30",
+      "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
+      "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://edgeivaikin.com/ar/#website",
+      "url":"https://edgeivaikin.com/ar/",
+      "name":"Edge Ecosystem",
+      "inLanguage":"ar",
+      "publisher":{"@id":"https://edgeivaikin.com/#organization"}
+    },
+    {
+      "@type":"Service",
+      "@id":"https://edgeivaikin.com/ar/#services",
+      "name":"خدمات رقمية للشركات وأنظمة CRM والتكامل والتسليم",
+      "provider":{"@id":"https://edgeivaikin.com/#organization"},
+      "serviceType":["منصات و CRM","أتمتة وتكاملات","اعتمادية وتسليم"],
+      "hasOfferCatalog":{
+        "@type":"OfferCatalog",
+        "name":"أسعار استرشادية",
+        "itemListElement":[
+          {"@type":"Offer","name":"مرحلة تجريبية (2–6 أسابيع)","priceSpecification":{"@type":"PriceSpecification","minPrice":25000,"priceCurrency":"USD"}},
+          {"@type":"Offer","name":"تطوير مخصص وتكامل","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":100,"priceCurrency":"USD","unitCode":"HUR"}},
+          {"@type":"Offer","name":"استشارات تقنية استراتيجية وتدقيق","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":150,"priceCurrency":"USD","unitCode":"HUR"}},
+          {"@type":"Offer","name":"التشغيل والدعم","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":3500,"priceCurrency":"USD","unitCode":"MON"}}
+        ]
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://edgeivaikin.com/ar/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"هل نحتاج إلى مواصفات تقنية مكتملة؟","acceptedAnswer":{"@type":"Answer","text":"لا. ابدأ بوصف العملية الحالية والأنظمة المعنية والنتيجة المطلوبة. نوضّح النطاق والمتطلبات قبل التطوير."}},
+        {"@type":"Question","name":"هل يمكنكم العمل مع أنظمتنا وفريقنا الحالي؟","acceptedAnswer":{"@type":"Answer","text":"تشمل خدماتنا التكامل والمنصات ودعم التسليم. تعتمد الإمكانية على صلاحيات الوصول وقيود API والمسؤوليات المتفق عليها مع فريقكم."}},
+        {"@type":"Question","name":"ما الذي يحدّد السعر والمدة؟","acceptedAnswer":{"@type":"Answer","text":"نطاق العمل والتكاملات وجودة البيانات ومتطلبات القبول. الأسعار المنشورة تبدأ من القيم المذكورة؛ ويُتفق على النطاق والتكلفة والمدة النهائية بشكل منفصل."}}
+      ]
+    }
+  ]
 }
   </script>
   <!-- Google Tag Manager (deferred) -->

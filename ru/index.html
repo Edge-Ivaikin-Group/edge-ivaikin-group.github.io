@@ -33,19 +33,57 @@
   <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"Organization",
-  "@id":"https://edgeivaikin.com/#organization",
-  "name":"Edge Ecosystem",
-  "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
-  "taxID":"9707054215",
-  "identifier":{"@type":"PropertyValue","propertyID":"ОГРН","value":"1257700561590"},
-  "foundingDate":"2025-12-16",
-  "url":"https://edgeivaikin.com/",
-  "logo":"https://edgeivaikin.com/assets/logo.png",
-  "email":"hello@edgeivaikin.com",
-  "telephone":"+7 995 657-37-30",
-  "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
-  "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://edgeivaikin.com/#organization",
+      "name":"Edge Ecosystem",
+      "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
+      "taxID":"9707054215",
+      "identifier":{"@type":"PropertyValue","propertyID":"ОГРН","value":"1257700561590"},
+      "foundingDate":"2025-12-16",
+      "url":"https://edgeivaikin.com/",
+      "logo":"https://edgeivaikin.com/assets/logo.png",
+      "email":"hello@edgeivaikin.com",
+      "telephone":"+7 995 657-37-30",
+      "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
+      "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://edgeivaikin.com/ru/#website",
+      "url":"https://edgeivaikin.com/ru/",
+      "name":"Edge Ecosystem",
+      "inLanguage":"ru",
+      "publisher":{"@id":"https://edgeivaikin.com/#organization"}
+    },
+    {
+      "@type":"Service",
+      "@id":"https://edgeivaikin.com/ru/#services",
+      "name":"Запуск цифровых услуг, CRM, интеграций и автоматизации",
+      "provider":{"@id":"https://edgeivaikin.com/#organization"},
+      "serviceType":["Платформы и CRM","Автоматизация и интеграции","Надёжность и поставка"],
+      "hasOfferCatalog":{
+        "@type":"OfferCatalog",
+        "name":"Ориентиры стоимости",
+        "itemListElement":[
+          {"@type":"Offer","name":"Пилотный этап (2–6 недель)","priceSpecification":{"@type":"PriceSpecification","minPrice":1500000,"priceCurrency":"RUB"}},
+          {"@type":"Offer","name":"Заказная разработка и интеграция","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":4500,"priceCurrency":"RUB","unitCode":"HUR"}},
+          {"@type":"Offer","name":"Стратегический ИТ-консалтинг и аудит","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":6000,"priceCurrency":"RUB","unitCode":"HUR"}},
+          {"@type":"Offer","name":"Эксплуатация и поддержка","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":150000,"priceCurrency":"RUB","unitCode":"MON"}}
+        ]
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://edgeivaikin.com/ru/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"Нужно ли готовое техническое задание?","acceptedAnswer":{"@type":"Answer","text":"Нет. Для начала достаточно описать процесс, задействованные системы и нужный результат. Объём работ и зависимости уточняются до разработки."}},
+        {"@type":"Question","name":"Можно работать с нашими системами и командой?","acceptedAnswer":{"@type":"Answer","text":"Да, интеграции, платформы и поддержка поставки входят в наши услуги. Возможность подключения зависит от доступов, ограничений API и распределения ответственности с вашей командой."}},
+        {"@type":"Question","name":"От чего зависят стоимость и сроки?","acceptedAnswer":{"@type":"Answer","text":"От объёма работ, интеграций, качества данных и требований к приёмке. Указанные цены — ориентиры «от»; итоговый объём, стоимость и сроки согласуются отдельно."}}
+      ]
+    }
+  ]
 }
   </script>
   <!-- Google Tag Manager (deferred) -->

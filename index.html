@@ -33,19 +33,57 @@
   <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"Organization",
-  "@id":"https://edgeivaikin.com/#organization",
-  "name":"Edge Ecosystem",
-  "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
-  "taxID":"9707054215",
-  "identifier":{"@type":"PropertyValue","propertyID":"ОГРН","value":"1257700561590"},
-  "foundingDate":"2025-12-16",
-  "url":"https://edgeivaikin.com/",
-  "logo":"https://edgeivaikin.com/assets/logo.png",
-  "email":"hello@edgeivaikin.com",
-  "telephone":"+7 995 657-37-30",
-  "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
-  "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://edgeivaikin.com/#organization",
+      "name":"Edge Ecosystem",
+      "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
+      "taxID":"9707054215",
+      "identifier":{"@type":"PropertyValue","propertyID":"ОГРН","value":"1257700561590"},
+      "foundingDate":"2025-12-16",
+      "url":"https://edgeivaikin.com/",
+      "logo":"https://edgeivaikin.com/assets/logo.png",
+      "email":"hello@edgeivaikin.com",
+      "telephone":"+7 995 657-37-30",
+      "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
+      "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://edgeivaikin.com/#website",
+      "url":"https://edgeivaikin.com/",
+      "name":"Edge Ecosystem",
+      "inLanguage":"en",
+      "publisher":{"@id":"https://edgeivaikin.com/#organization"}
+    },
+    {
+      "@type":"Service",
+      "@id":"https://edgeivaikin.com/#services",
+      "name":"Digital services, CRM, integrations and delivery",
+      "provider":{"@id":"https://edgeivaikin.com/#organization"},
+      "serviceType":["Platforms & CRM","Automation & Integrations","Reliability & Delivery"],
+      "hasOfferCatalog":{
+        "@type":"OfferCatalog",
+        "name":"Published pricing anchors",
+        "itemListElement":[
+          {"@type":"Offer","name":"Service pilot (2–6 weeks)","priceSpecification":{"@type":"PriceSpecification","minPrice":25000,"priceCurrency":"USD"}},
+          {"@type":"Offer","name":"Custom development & integration","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":100,"priceCurrency":"USD","unitCode":"HUR"}},
+          {"@type":"Offer","name":"Strategic IT consulting & audit","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":150,"priceCurrency":"USD","unitCode":"HUR"}},
+          {"@type":"Offer","name":"Operation & support","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":3500,"priceCurrency":"USD","unitCode":"MON"}}
+        ]
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://edgeivaikin.com/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"Do we need a finished specification?","acceptedAnswer":{"@type":"Answer","text":"No. Start with the current process, the systems involved and the result you want. Scope and dependencies are clarified before development."}},
+        {"@type":"Question","name":"Can you work with our existing systems and team?","acceptedAnswer":{"@type":"Answer","text":"Integration, platforms and delivery support are part of our services. Feasibility depends on system access, API limits and the responsibilities agreed with your team."}},
+        {"@type":"Question","name":"What determines the price and timeline?","acceptedAnswer":{"@type":"Answer","text":"Scope, integrations, data quality and acceptance requirements. The published prices are starting points; the final scope, cost and timeline are agreed separately."}}
+      ]
+    }
+  ]
 }
   </script>
   <!-- Google Tag Manager (deferred) -->

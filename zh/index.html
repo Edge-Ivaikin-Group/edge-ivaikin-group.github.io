@@ -33,19 +33,57 @@
   <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"Organization",
-  "@id":"https://edgeivaikin.com/#organization",
-  "name":"Edge Ecosystem",
-  "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
-  "taxID":"9707054215",
-  "identifier":{"@type":"PropertyValue","propertyID":"ОГРН","value":"1257700561590"},
-  "foundingDate":"2025-12-16",
-  "url":"https://edgeivaikin.com/",
-  "logo":"https://edgeivaikin.com/assets/logo.png",
-  "email":"hello@edgeivaikin.com",
-  "telephone":"+7 995 657-37-30",
-  "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
-  "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://edgeivaikin.com/#organization",
+      "name":"Edge Ecosystem",
+      "legalName":"ООО «ЭДЖ ЭКОСИСТЕМА»",
+      "taxID":"9707054215",
+      "identifier":{"@type":"PropertyValue","propertyID":"ОГРН","value":"1257700561590"},
+      "foundingDate":"2025-12-16",
+      "url":"https://edgeivaikin.com/",
+      "logo":"https://edgeivaikin.com/assets/logo.png",
+      "email":"hello@edgeivaikin.com",
+      "telephone":"+7 995 657-37-30",
+      "address":{"@type":"PostalAddress","streetAddress":"1-й Тихвинский тупик, д. 5-7, помещ. 1П","addressLocality":"Москва","postalCode":"127055","addressCountry":"RU"},
+      "founder":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Станиславович Ивайкин","url":"https://ivaikin.com/","sameAs":["https://www.linkedin.com/in/timothyivaikin/","https://t.me/TimothyIvaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin"]}
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://edgeivaikin.com/zh/#website",
+      "url":"https://edgeivaikin.com/zh/",
+      "name":"Edge Ecosystem",
+      "inLanguage":"zh-Hans",
+      "publisher":{"@id":"https://edgeivaikin.com/#organization"}
+    },
+    {
+      "@type":"Service",
+      "@id":"https://edgeivaikin.com/zh/#services",
+      "name":"企业数字服务、CRM、系统集成与交付",
+      "provider":{"@id":"https://edgeivaikin.com/#organization"},
+      "serviceType":["平台与 CRM","自动化与集成","可靠性与交付"],
+      "hasOfferCatalog":{
+        "@type":"OfferCatalog",
+        "name":"价格参考",
+        "itemListElement":[
+          {"@type":"Offer","name":"服务试点（2–6 周）","priceSpecification":{"@type":"PriceSpecification","minPrice":25000,"priceCurrency":"USD"}},
+          {"@type":"Offer","name":"定制开发与集成","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":100,"priceCurrency":"USD","unitCode":"HUR"}},
+          {"@type":"Offer","name":"战略 IT 咨询与审计","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":150,"priceCurrency":"USD","unitCode":"HUR"}},
+          {"@type":"Offer","name":"运维与支持","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":3500,"priceCurrency":"USD","unitCode":"MON"}}
+        ]
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://edgeivaikin.com/zh/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"需要完整的技术规格吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。先描述当前流程、涉及的系统和期望结果。开发前再明确范围和依赖条件。"}},
+        {"@type":"Question","name":"能与现有系统和团队合作吗？","acceptedAnswer":{"@type":"Answer","text":"系统集成、平台开发和交付支持都属于我们的服务。可行性取决于系统访问权限、API 限制，以及与您团队约定的职责。"}},
+        {"@type":"Question","name":"价格和周期由什么决定？","acceptedAnswer":{"@type":"Answer","text":"工作范围、集成需求、数据质量和验收要求。所列价格为起始参考；最终范围、费用和周期另行商定。"}}
+      ]
+    }
+  ]
 }
   </script>
   <!-- Google Tag Manager (deferred) -->
