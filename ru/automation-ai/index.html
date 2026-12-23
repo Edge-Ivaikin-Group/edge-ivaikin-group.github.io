@@ -184,10 +184,11 @@ if('requestIdleCallback' in window){requestIdleCallback(_loadYM)}else{addEventLi
     <section class="section lead-section" aria-labelledby="lead-title">
       <div class="lead-intro">
         <h2 id="lead-title">Опишите процесс, который вас раздражает или дорого обходится</h2>
-        <p>Форма соберёт короткий текст. После нажатия откроется готовое сообщение в WhatsApp. Ничего не отправится без вашего последнего нажатия.</p>
+        <p>Форма соберёт короткий текст. После нажатия откроется готовое сообщение в Telegram — текст автоматически скопируется в буфер. Ничего не отправится без вашего последнего нажатия.</p>
         <div class="direct-links">
           <a data-goal="contact_telegram" href="https://t.me/TIMOTHYIVAIKIN" target="_blank" rel="noopener">Telegram @TIMOTHYIVAIKIN</a>
-          <a data-goal="contact_phone" href="tel:+79956573730">+7 995 657-37-30</a>
+          <a data-goal="contact_email" href="mailto:hello@edgeivaikin.com">hello@edgeivaikin.com</a>
+          <a data-goal="contact_calendar" href="https://calendar.app.google/4aFN841D87V6or7q9" target="_blank" rel="noopener">Выбрать время разговора</a>
         </div>
       </div>
 
@@ -198,7 +199,7 @@ if('requestIdleCallback' in window){requestIdleCallback(_loadYM)}else{addEventLi
             <input id="lead-name" name="name" autocomplete="name" required>
           </div>
           <div class="field">
-            <label for="lead-contact">Ваш Telegram, WhatsApp или email</label>
+            <label for="lead-contact">Ваш Telegram или email</label>
             <input id="lead-contact" name="contact" autocomplete="email" required>
           </div>
         </div>
@@ -223,8 +224,8 @@ if('requestIdleCallback' in window){requestIdleCallback(_loadYM)}else{addEventLi
           <span>Согласен передать эти данные Тимофею для ответа по моему запросу.</span>
         </label>
         <div class="form-actions">
-          <button class="button button-primary" type="submit">Открыть сообщение в WhatsApp</button>
-          <button class="button button-quiet" type="button" id="telegram-copy">Скопировать для Telegram</button>
+          <button class="button button-primary" type="submit">Открыть Telegram и скопировать текст</button>
+          <button class="button button-quiet" type="button" id="email-handoff">Отправить на email</button>
         </div>
         <p class="form-status" id="form-status" aria-live="polite"></p>
       </form>
@@ -254,7 +255,8 @@ if('requestIdleCallback' in window){requestIdleCallback(_loadYM)}else{addEventLi
     </div>
     <div class="footer-links">
       <a data-goal="contact_telegram" href="https://t.me/TIMOTHYIVAIKIN" target="_blank" rel="noopener">Telegram</a>
-      <a href="https://wa.me/79956573730" target="_blank" rel="noopener">WhatsApp</a>
+      <a data-goal="contact_email" href="mailto:hello@edgeivaikin.com">Email</a>
+      <a data-goal="contact_calendar" href="https://calendar.app.google/4aFN841D87V6or7q9" target="_blank" rel="noopener">Календарь</a>
       <a href="/ru/automation-ai/timothy-ivaikin-automation-ai.pdf">PDF</a>
       <a href="/ru/">Edge Ecosystem</a>
     </div>

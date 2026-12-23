@@ -95,7 +95,8 @@ test('funnel pages: 7 steps in EN and RU, noindex, canonical, scripts, chain of 
         assert.ok(html.includes(`class="btn primary" href="${base}${n + 1}/"`), `${url} next`);
         assert.ok(html.includes(`href="${base}7/" data-ladder-contact`), `${url} contact`);
       } else {
-        for (const needle of ['https://t.me/TimothyIvaikin', 'https://calendar.app.google/', 'mailto:hello@edgeivaikin.com', 'tel:+79956573730']) assert.ok(html.includes(needle), `${url} ${needle}`);
+        for (const needle of ['https://t.me/TimothyIvaikin', 'https://calendar.app.google/', 'mailto:hello@edgeivaikin.com']) assert.ok(html.includes(needle), `${url} ${needle}`);
+        assert.ok(!/995\D*657\D*37\D*30/.test(html), `${url} must not expose personal phone`);
       }
     }
   }

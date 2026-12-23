@@ -233,7 +233,7 @@ test('ladder: safe without ym, without IntersectionObserver', async () => {
 test('ladder: link classification stays identical to goals.js', async () => {
   const ladder = await read('assets/ladder.js');
   const goals = await read('assets/goals.js');
-  const links = ['mailto:a@b.c', 'tel:+79956573730', 'https://calendar.app.google/x', 'https://wa.me/1', 'https://api.whatsapp.com/send', 'https://t.me/TimothyIvaikin', 'https://t.me/EdgeExecuteBot', 'https://t.me/timothy_ivaikin_ru', 'https://t.me/+abc', 'https://t.me/joinchat/abc', 'https://www.linkedin.com/in/x', 'https://x.com/a/file.pdf', 'https://example.com/', '#contact', '/ru/', 'javascript:void(0)'];
+  const links = ['mailto:a@b.c', 'tel:+70000000000', 'https://calendar.app.google/x', 'https://wa.me/1', 'https://api.whatsapp.com/send', 'https://t.me/TimothyIvaikin', 'https://t.me/EdgeExecuteBot', 'https://t.me/timothy_ivaikin_ru', 'https://t.me/+abc', 'https://t.me/joinchat/abc', 'https://www.linkedin.com/in/x', 'https://x.com/a/file.pdf', 'https://example.com/', '#contact', '/ru/', 'javascript:void(0)'];
   const classify = (src, expr) => {
     const out = [];
     const ctx = { window: { location: { href: 'https://edgeivaikin.com/' }, ym() {} }, document: { addEventListener() {}, querySelector: () => null, documentElement: { getAttribute: () => 'en' } }, URL, Object, JSON, Date, out };

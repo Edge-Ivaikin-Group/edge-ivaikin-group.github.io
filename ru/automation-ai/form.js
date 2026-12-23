@@ -66,6 +66,14 @@ async function copyText(text) {
   area.remove();
 }
 
+export function buildEmailUrl(email, message) {
+  const params = new URLSearchParams({
+    subject: 'Разбор процесса — Edge Ecosystem',
+    body: message,
+  });
+  return `mailto:${email}?${params.toString().replace(/\+/g, '%20')}`;
+}
+
 export async function handoffToTelegram(message, { copy, open }) {
   open('https://t.me/TIMOTHYIVAIKIN');
   await copy(message);
@@ -85,22 +93,13 @@ function track(action, attribution) {
 function setupForm() {
   const form = document.querySelector('#lead-form');
   const status = document.querySelector('#form-status');
-  const telegramButton = document.querySelector('#telegram-copy');
-  if (!form || !status || !telegramButton) return;
+  const emailButton = document.querySelector('#email-handoff');
+  if (!form || !status) return;
 
   const attribution = parseAttribution(window.location.search);
 
-  form.addEventListener('submit', (event) => {
+  form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    if (!form.reportValidity()) return;
-    const message = buildLeadMessage(formFields(form), attribution);
-    const url = buildWhatsAppUrl('79956573730', message);
-    track('whatsapp_opened', attribution);
-    window.open(url.toString(), '_blank', 'noopener');
-    status.textContent = 'Открылось готовое сообщение. Проверьте его и нажмите «Отправить» в WhatsApp.';
-  });
-
-  telegramButton.addEventListener('click', async () => {
     if (!form.reportValidity()) return;
     const message = buildLeadMessage(formFields(form), attribution);
     try {
@@ -114,6 +113,17 @@ function setupForm() {
       status.textContent = 'Не удалось скопировать автоматически. Откройте Telegram по ссылке слева и напишите Тимофею.';
     }
   });
+
+  if (emailButton) {
+    emailButton.addEventListener('click', () => {
+      if (!form.reportValidity()) return;
+      const message = buildLeadMessage(formFields(form), attribution);
+      const mailto = buildEmailUrl('hello@edgeivaikin.com', message);
+      track('email_opened', attribution);
+      window.location.href = mailto;
+      status.textContent = 'Открылось готовое письмо на hello@edgeivaikin.com. Проверьте его и отправьте.';
+    });
+  }
 }
 
 if (typeof document !== 'undefined') setupForm();

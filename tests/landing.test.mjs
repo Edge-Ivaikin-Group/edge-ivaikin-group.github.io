@@ -185,9 +185,10 @@ for (const locale of locales) {
       assert.ok(plain(footer).includes(identifier), `legal identifier retained: ${identifier}`);
     }
     const hrefs = new Set(elements(footer, 'a').map(({ attrs }) => attrs.href));
-    for (const href of ['/company/', '/deck/', 'tel:+79956573730', 'mailto:hello@edgeivaikin.com']) {
+    for (const href of ['/company/', '/deck/', 'https://t.me/TimothyIvaikin', 'mailto:hello@edgeivaikin.com']) {
       assert.ok(hrefs.has(href), `legal/contact destination retained: ${href}`);
     }
+    assert.ok(!/995\D*657\D*37\D*30/.test(html), `${locale.lang}: personal mobile phone must not appear`);
     const sources = new Set(elements(section(html, 'history'), 'a').map(({ attrs }) => attrs.href));
     for (const href of [
       'https://www.spa.gov.sa/en/N2002647',

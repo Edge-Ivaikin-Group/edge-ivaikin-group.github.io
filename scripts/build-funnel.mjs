@@ -10,8 +10,6 @@ const ORIGIN = 'https://edgeivaikin.com';
 const CALENDAR = 'https://calendar.app.google/4aFN841D87V6or7q9';
 const TELEGRAM = 'https://t.me/TimothyIvaikin';
 const BOT = 'https://t.me/EdgeExecuteBot';
-const PHONE_HREF = 'tel:+79956573730';
-const PHONE = '+7 995 657\u201137\u201130';
 
 // The mail links are taken from the live home pages so the subject and the brief template stay identical.
 async function mailto(file) {
@@ -157,7 +155,6 @@ const C = {
         <a class="btn" href="${CALENDAR}" target="_blank" rel="noopener">Choose a time to talk</a>
         <a class="btn opt-extra" href="${BOT}" target="_blank" rel="noopener">Telegram bot</a>
         <a class="btn opt-extra" href="mailto:hello@edgeivaikin.com">hello@edgeivaikin.com</a>
-        <a class="btn opt-extra" href="${PHONE_HREF}">${PHONE}</a>
       </div>
       <p class="hero-note">For enterprise and public-sector partners: detailed references are available under NDA. Office: Moscow City, Federation Tower East, 35th floor.</p>`,
     },
@@ -270,7 +267,6 @@ const C = {
         <a class="btn" href="${CALENDAR}" target="_blank" rel="noopener">Выбрать время разговора</a>
         <a class="btn opt-extra" href="${BOT}" target="_blank" rel="noopener">Telegram-бот</a>
         <a class="btn opt-extra" href="mailto:hello@edgeivaikin.com">hello@edgeivaikin.com</a>
-        <a class="btn opt-extra" href="${PHONE_HREF}">${PHONE}</a>
       </div>
       <p class="hero-note">Для корпоративных и государственных партнёров: детальные референсы \u2014 под NDA. Офис: Москва-Сити, башня \u00abФедерация Восток\u00bb, 35 этаж.</p>`,
     },
@@ -357,7 +353,7 @@ const ldScript = (obj) => `  <script type="application/ld+json">${JSON.stringify
 function jsonLd(lang, n, t, c, body, url, seoTitle, seoDesc) {
   const org = {
     '@type': 'Organization', '@id': ORG_ID, name: 'Edge Ecosystem', legalName: lang === 'ru' ? 'ООО «ЭДЖ ЭКОСИСТЕМА»' : 'OOO "EDGE ECOSYSTEM"',
-    url: ORIGIN + '/', logo: ORIGIN + '/assets/logo.png', taxID: '9707054215', email: 'hello@edgeivaikin.com', telephone: '+7 995 657-37-30',
+    url: ORIGIN + '/', logo: ORIGIN + '/assets/logo.png', taxID: '9707054215', email: 'hello@edgeivaikin.com',
     address: { '@type': 'PostalAddress', addressLocality: lang === 'ru' ? 'Москва' : 'Moscow', addressCountry: 'RU' },
     sameAs: ['https://www.linkedin.com/in/timothyivaikin/', 'https://t.me/TimothyIvaikin'],
   };

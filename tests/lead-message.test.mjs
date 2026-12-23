@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
+  buildEmailUrl,
   buildLeadMessage,
   buildWhatsAppUrl,
   handoffToTelegram,
@@ -33,11 +34,18 @@ test('buildLeadMessage creates a concrete qualification brief with source', () =
   assert.match(message, /Источник: winjoy \/ networking \/ problem_interviews/);
 });
 
-test('buildWhatsAppUrl targets Timothy and encodes the brief', () => {
-  const url = buildWhatsAppUrl('79956573730', 'Привет, Тимофей!\nТест');
+test('buildWhatsAppUrl encodes a given phone and brief', () => {
+  const url = buildWhatsAppUrl('79990000000', 'Привет, Тимофей!\nТест');
   assert.equal(url.origin, 'https://wa.me');
-  assert.equal(url.pathname, '/79956573730');
+  assert.equal(url.pathname, '/79990000000');
   assert.equal(url.searchParams.get('text'), 'Привет, Тимофей!\nТест');
+});
+
+test('buildEmailUrl targets corporate email and encodes the brief', () => {
+  const href = buildEmailUrl('hello@edgeivaikin.com', 'Привет, Тимофей!\nТест');
+  assert.ok(href.startsWith('mailto:hello@edgeivaikin.com?'));
+  assert.match(href, /subject=/);
+  assert.match(href, /body=/);
 });
 
 test('Telegram handoff opens synchronously before awaiting clipboard', async () => {
