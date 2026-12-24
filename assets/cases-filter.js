@@ -447,15 +447,17 @@
 
     var resetBtn = document.createElement('button');
     resetBtn.type = 'button';
-    resetBtn.className = 'cases-meta-btn';
+    resetBtn.className = 'cases-meta-btn is-inactive-control';
     resetBtn.textContent = t.reset;
-    resetBtn.hidden = true;
+    resetBtn.setAttribute('aria-hidden', 'true');
+    resetBtn.tabIndex = -1;
 
     var copyBtn = document.createElement('button');
     copyBtn.type = 'button';
-    copyBtn.className = 'cases-meta-btn';
+    copyBtn.className = 'cases-meta-btn is-inactive-control';
     copyBtn.textContent = t.copyLink;
-    copyBtn.hidden = true;
+    copyBtn.setAttribute('aria-hidden', 'true');
+    copyBtn.tabIndex = -1;
 
     var ctaLink = document.createElement('a');
     ctaLink.className = 'cases-meta-cta';
@@ -488,10 +490,21 @@
       '<a class="btn primary" href="https://t.me/TimothyIvaikin" target="_blank" rel="noopener">' + t.emptyCta + '</a>' +
       '</div>';
     var contentContainer = sections[0] ? sections[0].parentNode : main;
+    if (contentContainer && contentContainer.classList) contentContainer.classList.add('cases-results-shell');
     if (sections[0]) contentContainer.insertBefore(emptyBox, sections[0]);
 
     var state = { filter: 'all', q: '' };
     var searchTimer = null;
+
+    function setMetaControlVisible(el, visible) {
+      el.classList.toggle('is-inactive-control', !visible);
+      el.setAttribute('aria-hidden', visible ? 'false' : 'true');
+      el.tabIndex = visible ? 0 : -1;
+    }
+
+    function toolbarNaturalTop() {
+      return Math.round(hero.getBoundingClientRect().bottom + window.scrollY);
+    }
 
     function syncUrl() {
       try {
@@ -547,9 +560,16 @@
 
       var isFiltered = state.filter !== 'all' || Boolean(qNorm);
       statusEl.textContent = t.showing(visible, total);
-      resetBtn.hidden = !isFiltered;
-      copyBtn.hidden = !isFiltered;
+      setMetaControlVisible(resetBtn, isFiltered);
+      setMetaControlVisible(copyBtn, isFiltered);
       emptyBox.hidden = visible > 0;
+
+      if (opts.anchorScroll) {
+        var topAnchor = toolbarNaturalTop();
+        if (window.scrollY > topAnchor) {
+          window.scrollTo(0, topAnchor);
+        }
+      }
 
       if (!opts.skipUrl) syncUrl();
       if (opts.trackFilter) {
@@ -573,7 +593,7 @@
       var next = normalizeFilter(btn.getAttribute('data-filter'));
       if (next === state.filter && state.filter !== 'all') next = 'all';
       state.filter = next;
-      apply({ trackFilter: true, source: 'click' });
+      apply({ trackFilter: true, source: 'click', anchorScroll: true });
     });
 
     searchInput.addEventListener('input', function () {
@@ -594,9 +614,14 @@
 
     copyBtn.addEventListener('click', function () {
       var url = window.location.href;
+      var lockedW = copyBtn.offsetWidth;
+      if (lockedW) copyBtn.style.minWidth = lockedW + 'px';
       var done = function () {
         copyBtn.textContent = t.copied;
-        window.setTimeout(function () { copyBtn.textContent = t.copyLink; }, 1800);
+        window.setTimeout(function () {
+          copyBtn.textContent = t.copyLink;
+          copyBtn.style.minWidth = '';
+        }, 1800);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(done, done);

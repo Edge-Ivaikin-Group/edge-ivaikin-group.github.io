@@ -128,5 +128,21 @@ test('cases pages expose filter script, enriched CollectionPage/ItemList/Breadcr
     const itemList = ld['@graph'].find((n) => n['@type'] === 'ItemList');
     assert.equal(itemList.numberOfItems, 146, `${locale} ItemList reports all 146 cases`);
     assert.ok(itemList.itemListElement.length >= 10, `${locale} ItemList highlights flagship cases`);
+
+    // No-JS & SEO safety invariants: all 146 cards & sections visible in raw HTML, clean canonical, no noindex
+    assert.ok(!html.includes('case-hidden'), `${locale} raw HTML has no pre-hidden cards for no-JS/SEO`);
+    assert.ok(!html.includes('section-hidden'), `${locale} raw HTML has no pre-hidden sections for no-JS/SEO`);
+    assert.ok(!/content="[^"]*noindex/i.test(html), `${locale} cases page remains indexable`);
+    assert.ok(!/rel="canonical"[^>]*\?/.test(html), `${locale} canonical never includes query parameters`);
+    for (const secId of ['engineering', 'client-work', 'edge-products', 'techno-media']) {
+      assert.ok(html.includes(`href="#${secId}"`) && html.includes(`id="${secId}"`), `${locale} no-JS anchor #${secId} works`);
+    }
   }
+
+  // Layout stability guard: active chip must not change font-weight, and scroll anchoring / gutter must be stabilized
+  const css = await read('assets/cases.css');
+  assert.ok(css.includes('scrollbar-gutter: stable'), 'cases.css stabilizes scrollbar gutter');
+  assert.ok(css.includes('overflow-anchor: none'), 'cases.css disables scroll anchoring jumps');
+  assert.ok(css.includes('.cases-meta-btn.is-inactive-control'), 'cases.css reserves meta button layout space');
+  assert.doesNotMatch(css, /\.case-chip\.is-active\s*\{[^}]*font-weight:\s*700/, 'active chip keeps constant font-weight to prevent horizontal jitter');
 });
