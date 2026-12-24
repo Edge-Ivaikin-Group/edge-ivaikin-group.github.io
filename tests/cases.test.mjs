@@ -115,7 +115,7 @@ test('cases pages expose filter script, enriched CollectionPage/ItemList/Breadcr
   for (const locale of locales) {
     const html = await read(`${locale}cases/index.html`);
     assert.ok(html.includes('<script src="/assets/goals.js" defer></script>'), `${locale} loads goals.js`);
-    assert.ok(html.includes('<script src="/assets/cases-filter.js" defer></script>'), `${locale} loads cases-filter.js`);
+    assert.match(html, /<script src="\/assets\/cases-filter\.js(?:\?v=\d+)?" defer><\/script>/, `${locale} loads cases-filter.js`);
     assert.ok(html.includes('https://t.me/TimothyIvaikin'), `${locale} bottom CTA has Telegram`);
     assert.ok(html.includes('https://calendar.app.google/4aFN841D87V6or7q9'), `${locale} bottom CTA has Calendar`);
     assert.ok(html.includes('mailto:hello@edgeivaikin.com'), `${locale} bottom CTA has corporate email`);
