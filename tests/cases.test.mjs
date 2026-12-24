@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
+import { runInNewContext } from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const locales = ['', 'ru/', 'zh/', 'ar/'];
@@ -88,4 +89,44 @@ test('the regulatory portal case preserves both legacy anchors and exposes both 
   }
   assert.ok(titles.every(Boolean));
   assert.notEqual(...titles);
+});
+
+test('cases pages expose filter script, enriched CollectionPage/ItemList/BreadcrumbList JSON-LD, and conversion CTAs in all 4 locales', async () => {
+  const filterSrc = await read('assets/cases-filter.js');
+  const ctx = { window: {} };
+  runInNewContext(filterSrc, ctx);
+  const api = ctx.window.__edgeCasesFilter;
+  assert.ok(api, 'cases-filter exports test hook');
+  assert.equal(api.normalizeFilter('medical'), 'medical');
+  assert.equal(api.normalizeFilter('clinic'), 'medical');
+  assert.equal(api.normalizeFilter('ai'), 'crm-ai');
+  assert.equal(api.normalizeFilter('top'), 'featured');
+  assert.equal(api.normalizeFilter('unknown-xyz'), 'all');
+
+  const enHtml = await read('cases/index.html');
+  const allIds = new Set([...enHtml.matchAll(/<article id="([\w-]+)"/g)].map((m) => m[1]));
+  for (const fid of Object.keys(api.FEATURED_IDS)) {
+    assert.ok(allIds.has(fid), `featured case id exists in HTML: ${fid}`);
+  }
+  for (const did of Object.keys(api.DOMAIN_BY_ID)) {
+    assert.ok(allIds.has(did), `domain override id exists in HTML: ${did}`);
+  }
+
+  for (const locale of locales) {
+    const html = await read(`${locale}cases/index.html`);
+    assert.ok(html.includes('<script src="/assets/goals.js" defer></script>'), `${locale} loads goals.js`);
+    assert.ok(html.includes('<script src="/assets/cases-filter.js" defer></script>'), `${locale} loads cases-filter.js`);
+    assert.ok(html.includes('https://t.me/TimothyIvaikin'), `${locale} bottom CTA has Telegram`);
+    assert.ok(html.includes('https://calendar.app.google/4aFN841D87V6or7q9'), `${locale} bottom CTA has Calendar`);
+    assert.ok(html.includes('mailto:hello@edgeivaikin.com'), `${locale} bottom CTA has corporate email`);
+    assert.ok(!/995\D*657\D*37\D*30/.test(html), `${locale} cases must not expose personal mobile phone`);
+
+    const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1]);
+    assert.ok(Array.isArray(ld['@graph']), `${locale} uses @graph JSON-LD`);
+    const types = new Set(ld['@graph'].map((n) => n['@type']));
+    assert.ok(types.has('CollectionPage') && types.has('BreadcrumbList') && types.has('ItemList'), `${locale} JSON-LD has CollectionPage, BreadcrumbList, ItemList`);
+    const itemList = ld['@graph'].find((n) => n['@type'] === 'ItemList');
+    assert.equal(itemList.numberOfItems, 146, `${locale} ItemList reports all 146 cases`);
+    assert.ok(itemList.itemListElement.length >= 10, `${locale} ItemList highlights flagship cases`);
+  }
 });

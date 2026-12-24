@@ -11,7 +11,7 @@ Partnership terms are agreed individually. The partner pages state that no stand
 - [Home (RU)](https://edgeivaikin.com/ru/)
 - [Home (ZH)](https://edgeivaikin.com/zh/)
 - [Home (AR)](https://edgeivaikin.com/ar/)
-- [Project cases (EN)](https://edgeivaikin.com/cases/): the joint portfolio of Timothy Ivaikin and Edge, including Techno Media’s project archive, partner delivery and Edge products
+- [Project cases (EN)](https://edgeivaikin.com/cases/): 146 documented projects from 2011–2026 (Timothy Ivaikin, Edge products, partner delivery and Techno Media archive); supports direct filter query views (`?filter=featured`, `verified`, `crm-ai`, `fintech`, `gov`, `edtech`, `retail`, `medical`, `realestate`, and `?q=`)
 - [Project cases (RU)](https://edgeivaikin.com/ru/cases/)
 - [Project cases (ZH)](https://edgeivaikin.com/zh/cases/)
 - [Project cases (AR)](https://edgeivaikin.com/ar/cases/)
